@@ -1,0 +1,7 @@
+git init
+git add .
+git commit -m "initial TFJS RFQ tool"
+# create repo on GitHub via UI, then in terminal:
+git remote add origin https://github.com/<your-username>/hipod-tfjs-rfq.git
+git branch -M main
+git push -u origin main
